@@ -4,8 +4,8 @@
 
 Material docente para la asignatura **Mecánica de Fluidos II** (UNED). Cuaderno interactivo sobre el flujo de un gas ideal en una tobera convergente-divergente, que complementa los capítulos 21 y 22 de A. Crespo, *Mecánica de Fluidos*.
 
-- **▶ Vista de aplicación** (se ejecuta sola, sin código): https://adolfoest.github.io/tobera-convergente-divergente/app/voici/render/tobera_convergente_divergente.html
-- **▶ Cuaderno con código** (resultados ya calculados, código modificable): https://adolfoest.github.io/tobera-convergente-divergente/lab/index.html?path=tobera_convergente_divergente.ipynb
+- **▶ Vista de aplicación** (se ejecuta sola, sin código): https://adolfoest.github.io/cuadernos-mfii/app/voici/render/tobera_convergente_divergente.html
+- **▶ Cuaderno con código** (resultados ya calculados, código modificable): https://adolfoest.github.io/cuadernos-mfii/lab/index.html?path=tobera_convergente_divergente.ipynb
 
 Todo se ejecuta **en el navegador** con [JupyterLite](https://jupyterlite.readthedocs.io) y [Pyodide](https://pyodide.org): los estudiantes no necesitan instalar nada.
 
