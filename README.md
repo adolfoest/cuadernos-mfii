@@ -20,7 +20,7 @@ Se ejecuta **en el navegador** con [JupyterLite](https://jupyterlite.readthedocs
 
 ## Cómo citar
 
-Esteban Paz, A. (2026). *Cuaderno interactivo de flujo isentrópico y onda de choque normal* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25040190
+Esteban, A. (2026). *Cuaderno interactivo de flujo isentrópico y onda de choque normal* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25040190
 
 ## Licencia
 
