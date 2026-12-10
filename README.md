@@ -1,4 +1,4 @@
-# Tobera convergente-divergente
+# Cuaderno interactivo de flujo isentrópico y onda de choque normal
 
 [![DOI](https://zenodo.org/badge/github/1490998321.svg)](https://doi.org/10.5281/zenodo.25040190)
 
