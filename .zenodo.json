@@ -4,7 +4,7 @@
   "description": "<p>Material docente original para la asignatura <em>Mecánica de Fluidos II</em> (UNED). Cuaderno Jupyter interactivo sobre el flujo de un gas ideal en una tobera convergente-divergente: relaciones isentrópicas, relación área–Mach y su resolución iterativa por Newton-Raphson, relaciones de la onda de choque normal, regímenes de funcionamiento, situación de la onda de choque en la parte divergente y gasto en función de la presión ambiente. Se ejecuta íntegramente en el navegador mediante JupyterLite y Pyodide. Complementa los capítulos 21 y 22 del texto base de A. Crespo, <em>Mecánica de Fluidos</em>.</p>",
   "creators": [
     {
-      "name": "Esteban Paz, Adolfo",
+      "name": "Esteban, Adolfo",
       "affiliation": "Universidad Nacional de Educación a Distancia (UNED)",
       "orcid": "0000-0002-3939-4073"
     }
