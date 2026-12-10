@@ -1,11 +1,11 @@
 cff-version: 1.2.0
 message: "Si utilizas este material, cítalo como se indica a continuación."
-title: "Tobera convergente-divergente: cuaderno interactivo de flujo isentrópico y onda de choque normal"
+title: "Cuaderno interactivo de flujo isentrópico y onda de choque normal"
 type: software
 version: 1.0.0
 license: CC-BY-4.0
 authors:
-  - family-names: "Esteban Paz"
+  - family-names: "Esteban"
     given-names: "Adolfo"
     affiliation: "Universidad Nacional de Educación a Distancia (UNED)"
     orcid: "https://orcid.org/0000-0002-3939-4073"
